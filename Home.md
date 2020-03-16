@@ -2,3 +2,4 @@
 * [[pre_load and post_load decorators]]
 * [[using class Meta]]
 * [[missing vs default]]
+* [[nesting schema within itself]]
